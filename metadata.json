@@ -1,0 +1,5 @@
+{
+  "name": "Copy of GemFinder Quiz App",
+  "description": "An intelligent quiz application that generates interactive quizzes from uploaded PDF or DOCX files using the Gemini API. Features a sleek dark theme, a live timer, and instant scoring.",
+  "requestFramePermissions": []
+}
